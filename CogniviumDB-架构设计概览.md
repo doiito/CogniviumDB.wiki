@@ -1,6 +1,6 @@
 # CogniviumDB 架构设计概览
 
-> **简体中文** · [**English**](ARCHITECTURE_OVERVIEW.en.md)
+> **简体中文** · [**English**](CogniviumDB Architecture Overview)
 >
 > 面向 Agent 的证据优先知识数据库（Agent Knowledge Database, AKDB）
 >

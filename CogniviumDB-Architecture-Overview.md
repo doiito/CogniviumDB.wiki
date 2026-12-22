@@ -1,6 +1,6 @@
 # CogniviumDB Architecture Overview
 
-> [**简体中文**](ARCHITECTURE_OVERVIEW.md) · **English**
+> [**简体中文**](CogniviumDB 架构设计概览) · **English**
 >
 > Evidence-first knowledge database for agents (Agent Knowledge Database, AKDB)
 >
